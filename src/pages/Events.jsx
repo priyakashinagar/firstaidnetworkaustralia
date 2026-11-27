@@ -63,7 +63,7 @@ export default function Events() {
             </div>
             <div className="relative">
               <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-2xl ring-1 ring-white/10">
-                <img alt="Event medic team providing first aid support at a community event" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.png" />
+                <img alt="Event medic team providing first aid support at a community event" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.webp" />
                 <div className="absolute inset-0 bg-black/20" />
               </div>
               <div className="absolute -bottom-5 right-6 bg-[#ca1254] text-white rounded-2xl px-6 py-4 shadow-xl shadow-[#ca1254]/40 hidden sm:block">
@@ -149,7 +149,7 @@ export default function Events() {
             <div style={{ opacity: "0", transform: "translateY(22px)", transition: "opacity 0.6s ease-out, transform 0.6s ease-out" }}>
               <div className="relative lg:ml-10">
                 <div className="relative aspect-[4/5] md:aspect-square rounded-[2rem] overflow-hidden shadow-2xl">
-                  <img alt="Event medical team providing first aid support at a community event" loading="eager" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.png" />
+                  <img alt="Event medical team providing first aid support at a community event" loading="eager" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.webp" />
                   <div className="absolute inset-0 bg-black/20" />
                 </div>
                 <div className="absolute -left-6 md:-left-12 top-1/2 -translate-y-1/2 bg-white rounded-2xl p-6 shadow-xl border border-gray-100 hidden sm:flex items-center gap-4">
@@ -208,7 +208,7 @@ export default function Events() {
             <div className="flex gap-5 overflow-x-hidden cursor-grab active:cursor-grabbing select-none px-4 md:px-8" style={{ scrollbarWidth: "none", msOverflowStyle: "none", WebkitOverflowScrolling: "touch" }}>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt={"School Carnivals & Excursions"} draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/cpr-classroom.png" />
+                  <img alt={"School Carnivals & Excursions"} draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/cpr-classroom.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -230,7 +230,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Sports Competitions" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/hero-training.png" />
+                  <img alt="Sports Competitions" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/hero-training.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -252,7 +252,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Community Festivals" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-childcare.png" />
+                  <img alt="Community Festivals" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-childcare.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -274,7 +274,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Corporate Events" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-first-aid.png" />
+                  <img alt="Corporate Events" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-first-aid.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -296,7 +296,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Event Medical Staff" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.png" />
+                  <img alt="Event Medical Staff" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -318,7 +318,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Public Gatherings" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/trainer.png" />
+                  <img alt="Public Gatherings" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/trainer.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -340,7 +340,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt={"School Carnivals & Excursions"} draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/cpr-classroom.png" />
+                  <img alt={"School Carnivals & Excursions"} draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/cpr-classroom.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -362,7 +362,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Sports Competitions" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/hero-training.png" />
+                  <img alt="Sports Competitions" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/hero-training.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -384,7 +384,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Community Festivals" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-childcare.png" />
+                  <img alt="Community Festivals" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-childcare.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -406,7 +406,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Corporate Events" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-first-aid.png" />
+                  <img alt="Corporate Events" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/course-first-aid.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -428,7 +428,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Event Medical Staff" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.png" />
+                  <img alt="Event Medical Staff" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/event-medical.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">
@@ -450,7 +450,7 @@ export default function Events() {
               </div>
               <div className="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-[360px] group/card">
                 <div className="relative h-[340px] sm:h-[380px] rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-500">
-                  <img alt="Public Gatherings" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/trainer.png" />
+                  <img alt="Public Gatherings" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover group-hover/card:scale-105 transition-transform duration-700" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/trainer.webp" />
                   <div className="absolute inset-0 bg-[#222544]/60" />
                   <div className="absolute top-4 left-4">
                     <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center">

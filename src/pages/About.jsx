@@ -56,7 +56,7 @@ export default function About() {
             </div>
             <div className="relative">
               <div className="relative aspect-[4/4] md:aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-2xl ring-1 ring-white/10">
-                <img alt="First Aid Network Australia training session" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/first.png" />
+                <img alt="First Aid Network Australia training session" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/first.webp" />
                 <div className="absolute inset-0 bg-black/20" />
               </div>
               <div className="absolute -left-4 md:-left-8 bottom-14 bg-white rounded-xl p-4 shadow-2xl border border-gray-100 hidden sm:flex items-center gap-3">

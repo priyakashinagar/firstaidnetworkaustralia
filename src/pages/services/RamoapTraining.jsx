@@ -52,7 +52,7 @@ export default function RamoapTraining() {
             </div>
             <div className="flex-shrink-0 w-full lg:w-[420px]">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-black/40 aspect-[4/3]">
-                <img alt="RAMOAP anaphylaxis training" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/ramap.png" />
+                <img alt="RAMOAP anaphylaxis training" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/ramap.webp" />
                 <div className="absolute inset-0 bg-black/20" />
                 <div className="absolute top-[12px] left-[12px] image-badge">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-graduation-cap w-4 h-4 text-[#ca1254]" aria-hidden="true">

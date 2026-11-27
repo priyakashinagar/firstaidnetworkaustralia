@@ -47,7 +47,7 @@ export default function DrugAlcoholTesting() {
             </div>
             <div className="flex-shrink-0 w-full lg:w-[420px]">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-black/40 aspect-[4/3]">
-                <img alt="Drug and alcohol testing services" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/drug.png" />
+                <img alt="Drug and alcohol testing services" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/drug.webp" />
                 <div className="absolute inset-0 bg-black/20" />
                 <div className="absolute top-[12px] left-[12px] image-badge">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-shield w-4 h-4 text-[#ca1254]" aria-hidden="true">
@@ -153,7 +153,7 @@ export default function DrugAlcoholTesting() {
                 </div>
               </div>
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
-                <img alt="Drug and alcohol testing services" loading="eager" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/drug1.png" />
+                <img alt="Drug and alcohol testing services" loading="eager" decoding="async" data-nimg="fill" className="object-cover" style={{ position: "absolute", height: "100%", width: "100%", left: "0", top: "0", right: "0", bottom: "0", color: "transparent" }} src="/images/drug1.webp" />
                 <div className="absolute inset-0 bg-black/20" />
               </div>
             </div>
