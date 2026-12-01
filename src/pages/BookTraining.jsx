@@ -97,14 +97,14 @@ export default function BookTraining() {
                   </div>
                   02 9627 2659
                 </a>
-                <a href="mailto:info@firstaidnetworkaustralia.com.au" className="flex items-center gap-2.5 text-white/50 hover:text-white/80 transition-colors text-sm">
+                <a href="mailto:admin@firstaidnetworkaustralia.com.au" className="flex items-center gap-2.5 text-white/50 hover:text-white/80 transition-colors text-sm">
                   <div className="w-8 h-8 rounded-lg bg-white/8 flex items-center justify-center">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail w-3.5 h-3.5 text-[#ca1254]" aria-hidden="true">
                       <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                       <rect x="2" y="4" width="20" height="16" rx="2" />
                     </svg>
                   </div>
-                  info@firstaidnetwork...
+                  admin@firstaidnetworkaustralia.com.au
                 </a>
               </div>
             </div>
@@ -471,7 +471,7 @@ export default function BookTraining() {
                     </svg>
                     02 9627 2659
                   </a>
-                  <a href="mailto:info@firstaidnetworkaustralia.com.au" className="inline-flex items-center justify-center gap-2 bg-white/10 border border-white/15 text-white rounded-xl px-5 py-3 text-sm font-semibold hover:bg-white/15 transition-all backdrop-blur-sm">
+                  <a href="mailto:admin@firstaidnetworkaustralia.com.au" className="inline-flex items-center justify-center gap-2 bg-white/10 border border-white/15 text-white rounded-xl px-5 py-3 text-sm font-semibold hover:bg-white/15 transition-all backdrop-blur-sm">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail w-4 h-4 text-[#ca1254]" aria-hidden="true">
                       <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                       <rect x="2" y="4" width="20" height="16" rx="2" />
